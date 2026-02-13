@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1770025963980" clover="3.2.0">
+  <project timestamp="1770025963980" name="All files">
+    <metrics statements="43" coveredstatements="43" conditionals="24" coveredconditionals="24" methods="8" coveredmethods="8" elements="75" coveredelements="75" complexity="0" loc="43" ncloc="43" packages="1" files="1" classes="1"/>
+    <file name="custom_hooks.ts" path="C:\Users\Alumno\Desktop\2Trimestre\interfaces\act1_test_unitarios\hooks\custom_hooks.ts">
+      <metrics statements="43" coveredstatements="43" conditionals="24" coveredconditionals="24" methods="8" coveredmethods="8"/>
+      <line num="4" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="5" count="2" type="stmt"/>
+      <line num="8" count="2" type="stmt"/>
+      <line num="12" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="13" count="1" type="stmt"/>
+      <line num="16" count="1" type="stmt"/>
+      <line num="22" count="3" type="stmt"/>
+      <line num="46" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="47" count="1" type="stmt"/>
+      <line num="49" count="2" type="stmt"/>
+      <line num="51" count="2" type="stmt"/>
+      <line num="52" count="10" type="cond" truecount="2" falsecount="0"/>
+      <line num="53" count="3" type="stmt"/>
+      <line num="56" count="2" type="stmt"/>
+      <line num="81" count="5" type="stmt"/>
+      <line num="82" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="83" count="1" type="stmt"/>
+      <line num="85" count="4" type="stmt"/>
+      <line num="86" count="4" type="stmt"/>
+      <line num="87" count="15" type="stmt"/>
+      <line num="89" count="4" type="stmt"/>
+      <line num="90" count="4" type="stmt"/>
+      <line num="115" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="116" count="1" type="stmt"/>
+      <line num="119" count="2" type="stmt"/>
+      <line num="120" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="121" count="1" type="stmt"/>
+      <line num="123" count="1" type="stmt"/>
+      <line num="149" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="150" count="1" type="stmt"/>
+      <line num="152" count="3" type="stmt"/>
+      <line num="153" count="3" type="stmt"/>
+      <line num="154" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="155" count="4" type="stmt"/>
+      <line num="156" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="157" count="1" type="stmt"/>
+      <line num="160" count="2" type="stmt"/>
+      <line num="170" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="171" count="2" type="stmt"/>
+      <line num="174" count="3" type="stmt"/>
+      <line num="175" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="176" count="2" type="stmt"/>
+      <line num="180" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>

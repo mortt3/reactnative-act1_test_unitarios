@@ -1,0 +1,16 @@
+{
+    "comunidades_autonomas": [
+        {
+            "codigo": "AR",
+            "nombre": "Aragón"
+        },
+        {
+            "codigo": "MD",
+            "nombre": "Madrid"
+        },
+        {
+            "codigo": "CT",
+            "nombre": "Cataluña"
+        }
+    ]
+}
